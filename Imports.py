@@ -22,12 +22,12 @@
 # result = sqrt(64) * pi
 # print(result)  # Output: 25.132741228718345
 
-# #This is an example of using the dir() function to list all the attributes and methods of the math module, and also checking the type of math.nan.
-# import math
-# print(dir(math))  # Output: List of all attributes and methods of the math module
-# print(math.nan, type(math.nan))  # Output: nan <class 'float'>
+#This is an example of using the dir() function to list all the attributes and methods of the math module, and also checking the type of math.nan.
+import math
+print(dir(math))  # Output: List of all attributes and methods of the math module
+print(math.nan, type(math.nan))  # Output: nan <class 'float'>
 
-#This is an example of importing a custom module named 'Eg_For_Imports' and calling its 'Welcome' function to print a welcome message.
-import Eg_For_Imports
-Eg_For_Imports.Welcome()
-print(Eg_For_Imports)
+# #This is an example of importing a custom module named 'Eg_For_Imports' and calling its 'Welcome' function to print a welcome message.
+# import Eg_For_Imports
+# Eg_For_Imports.Welcome()
+# print(Eg_For_Imports)
