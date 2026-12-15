@@ -1,0 +1,8 @@
+import os
+
+folders = os.listdir("data")
+print(folders)  # Output: List of all folders in the 'data' directory
+
+for folder in folders:
+    print(folder)  # Output: Name of each folder in the 'data' directory    
+    print(os.listdir(f"data/{folder}"))  # Output: List of all files in each folder

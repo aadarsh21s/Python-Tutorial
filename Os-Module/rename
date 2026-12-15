@@ -1,0 +1,4 @@
+import os
+
+for i in range(0, 7):
+    os.rename(f"data/week{i+1}", f"data/day{i+1}")
