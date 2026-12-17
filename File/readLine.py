@@ -11,7 +11,7 @@
 f = open("Python-Tutorial/File/Marks.txt", "r")
 i = 0
 while True:
-    i+=1 
+    i+=1
     line = f.readline()
     if not line:    
         break
@@ -22,7 +22,7 @@ while True:
     print(f"Marks of student {i} in subject 2 is {m2}")
     print(f"Marks of student {i} in subject 3 is {m3}")
 
-    print(f"Total marks of student {i} is {m1+m2+m3}")
+    print(line)
 
 #For Writelines 
 # f = open("Python-Tutorial/File/Marks.txt", "w")
