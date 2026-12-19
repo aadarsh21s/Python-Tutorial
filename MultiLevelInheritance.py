@@ -26,3 +26,4 @@ class GoldenRetriever(Dog):
 
 o = GoldenRetriever("Tom", "Black")
 o.showDetails()
+print(GoldenRetriever.mro())
